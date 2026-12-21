@@ -32,10 +32,10 @@ window.HUDDLE_CONFIG = {
   /* Your own songs — put the mp3 files in the repo with these names.
      If a file is missing, a built-in tune plays instead. */
   music: {
-    gameBegin: "audio/game-begin.mp3",     // "Let the game begin" button (Game 1)
+    gameBegin: "game-begin.mp3",     // "Let the game begin" button (Game 1)
     gameBeginFrom: "0:00",                 //   play it from this time (m:ss) …
     gameBeginTo: "0:15",                       //   … to this time — leave "" to play to the end
-    celebration: "audio/celebration.mp3"   // final "All alerts resolved" screen
+    celebration: "celebration.mp3"   // final "All alerts resolved" screen
   },
 
   riddle: {
