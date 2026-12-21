@@ -62,18 +62,18 @@ window.HUDDLE_CONFIG = {
     { title: "Kisi Disco Mein Jaayein", movie: "Bade Miyan Chote Miyan (1998)",
       song: "audio/songs/03-kisi-disco-mein-jaayein.mp3", tune: "", poster: "images/posters/03-kisi-disco-mein-jaayein.jpg", clipStart: "0:11", clipSeconds: 10, songFrom: "0:32", songTo: "1:05" },
     { title: "Tan Tana Tan", movie: "Judwaa (1997)",
-      song: "audio/songs/04-tan-tana-tan.mp3", tune: "", poster: "images/posters/04-tan-tana-tan.jpg", clipStart: "0:16", clipSeconds: 9, songFrom: "1:08", songTo: "1:35" },
+      song: "04-tan-tana-tan.mp3", tune: "", poster: "images/posters/04-tan-tana-tan.jpg", clipStart: "0:16", clipSeconds: 9, songFrom: "1:08", songTo: "1:35" },
     { title: "O O Jaane Jaana", movie: "Pyaar Kiya To Darna Kya (1998)",
       song: "audio/songs/05-o-o-jaane-jaana.mp3", tune: "", poster: "images/posters/05-o-o-jaane-jaana.jpg", clipStart: "1:03", clipSeconds: 7, songFrom: "1:28", songTo: "1:47" },
     { title: "Hum Dono Hain Alag Alag", movie: "Main Khiladi Tu Anari (1994)",
-      song: "audio/songs/06-hum-dono-hain-alag-alag.mp3", tune: "", poster: "images/posters/06-hum-dono-hain-alag-alag.jpg", clipStart: "0:12", clipSeconds: 8, songFrom: "1:40", songTo: "2:00" },
+      song: "06-hum-dono-hain-alag-alag.mp3", tune: "", poster: "images/posters/06-hum-dono-hain-alag-alag.jpg", clipStart: "0:12", clipSeconds: 8, songFrom: "1:40", songTo: "2:00" },
     { title: "Chunari Chunari", movie: "Biwi No. 1 (1999)",
-      song: "audio/songs/07-chunari-chunari.mp3", tune: "", poster: "images/posters/07-chunari-chunari.jpg", clipStart: "0:00", clipSeconds: 11, songFrom: "0:30", songTo: "0:50" },
+      song: "07-chunari-chunari.mp3", tune: "", poster: "images/posters/07-chunari-chunari.jpg", clipStart: "0:00", clipSeconds: 11, songFrom: "0:30", songTo: "0:50" },
     { title: "Badtameez Dil", movie: "Yeh Jawaani Hai Deewani (2013)",
-      song: "audio/songs/08-badtameez-dil.mp3", tune: "", poster: "images/posters/08-badtameez-dil.jpg", clipStart: "0:00", clipSeconds: 9, songFrom: "0:35", songTo: "0:50" },
+      song: "08-badtameez-dil.mp3", tune: "", poster: "images/posters/08-badtameez-dil.jpg", clipStart: "0:00", clipSeconds: 9, songFrom: "0:35", songTo: "0:50" },
     { title: "Rock On!!", movie: "Rock On!! (2008)",
-      song: "audio/songs/09-rock-on.mp3", tune: "", poster: "images/posters/09-rock-on.jpg", clipStart: "0:01", clipSeconds: 11, songFrom: "0:36", songTo: "0:54" },
+      song: "09-rock-on.mp3", tune: "", poster: "images/posters/09-rock-on.jpg", clipStart: "0:01", clipSeconds: 11, songFrom: "0:36", songTo: "0:54" },
     { title: "Kajra Re", movie: "Bunty Aur Babli (2005)",
-      song: "audio/songs/10-kajra-re.mp3", tune: "", poster: "images/posters/10-kajra-re.jpg", clipStart: "0:37", clipSeconds: 12, songFrom: "1:03", songTo: "1:23" }
+      song: "10-kajra-re.mp3", tune: "", poster: "images/posters/10-kajra-re.jpg", clipStart: "0:37", clipSeconds: 12, songFrom: "1:03", songTo: "1:23" }
   ]
 };
