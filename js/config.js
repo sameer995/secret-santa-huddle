@@ -40,7 +40,7 @@ window.HUDDLE_CONFIG = {
 
   riddle: {
     title: "Riddle Rumble",
-    teams: ["Team 1", "Team 2", "Team 3", "Team 4", "Team 5"],   // starting teams — add or rename freely
+    teams: ["T-1", "T-2", "T-3", "T-4", "T-5"],   // starting teams — add or rename freely
     teamCount: 5,                                                // how many show at first
     maxTeams: 12,                                                // most teams "+ Add team" allows
     penaltySeconds: 10,                                          // added by the "+10s" hint button
@@ -58,11 +58,11 @@ window.HUDDLE_CONFIG = {
 
   tunes: [
     { title: "Kacchi Kali", movie: "Dhurandar",
-      song: "audio/songs/01-kacchi-kali.mp3", tune: "", poster: "images/posters/01-kacchi-kali.jpg", clipStart: "0:00", clipSeconds: 8, songFrom: "0:30", songTo: "0:50" },
+      song: "audio/songs/01-kacchi-kali.mp3", tune: "", poster: "images/posters/01-kacchi-kali.jpg", clipStart: "0:44", clipSeconds: 8, songFrom: "1:24", songTo: "1:36" },
     { title: "Kisi Disco Mein Jaayein", movie: "Bade Miyan Chote Miyan (1998)",
       song: "audio/songs/03-kisi-disco-mein-jaayein.mp3", tune: "", poster: "images/posters/03-kisi-disco-mein-jaayein.jpg", clipStart: "0:11", clipSeconds: 10, songFrom: "0:32", songTo: "1:05" },
     { title: "Tan Tana Tan", movie: "Judwaa (1997)",
-      song: "04-tan-tana-tan.mp3", tune: "", poster: "images/posters/04-tan-tana-tan.jpg", clipStart: "0:16", clipSeconds: 9, songFrom: "1:08", songTo: "1:35" },
+      song: "04-tan-tana-tan.mp3", tune: "", poster: "images/posters/04-tan-tana-tan.jpg", clipStart: "0:16", clipSeconds: 9, songFrom: "1:18", songTo: "1:35" },
     { title: "O O Jaane Jaana", movie: "Pyaar Kiya To Darna Kya (1998)",
       song: "audio/songs/05-o-o-jaane-jaana.mp3", tune: "", poster: "images/posters/05-o-o-jaane-jaana.jpg", clipStart: "1:03", clipSeconds: 7, songFrom: "1:28", songTo: "1:47" },
     { title: "Hum Dono Hain Alag Alag", movie: "Main Khiladi Tu Anari (1994)",
