@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Santa Huddle 2026</title>
+<meta name="claude:search" content="An animated Christmas welcome screen for an office Secret Santa event, with a Christmas tree drawn as a glowing power-grid network, power lines strung with fairy lights, falling snow and a smart-meter readout. Swiping down plays a siren and opens a Nagios-style incident dashboard where event activities are acknowledged and resolved, ending in a celebration. Dark night-sky look with serif headlines.">
+
+<meta name="description" content="Secret Santa Huddle 2026 — a festive grid, live.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&family=Cinzel:wght@600;800;900&family=Great+Vibes&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="welcome-on">
+
+<!-- ============================ WELCOME ============================ -->
+<section id="welcome" aria-label="Welcome to the Secret Santa Huddle">
+  <div class="wl-moon" aria-hidden="true"><i></i></div>
+  <svg class="wl-sleigh" viewBox="0 0 360 120" aria-hidden="true">
+    <g class="deer"><path d="M18 62c6-10 22-12 34-8l6-10 4 2-3 10c4 3 5 8 3 12l6 8-4 3-7-8-10 2-6 12-4-1 4-12-11-2-8 10-4-2 8-12z"/><path d="M56 44l-4-12M56 44l6-10M52 36l-6-4M60 36l6-2" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+    <g class="deer" transform="translate(64 6)"><path d="M18 62c6-10 22-12 34-8l6-10 4 2-3 10c4 3 5 8 3 12l6 8-4 3-7-8-10 2-6 12-4-1 4-12-11-2-8 10-4-2 8-12z"/><path d="M56 44l-4-12M56 44l6-10M52 36l-6-4M60 36l6-2" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+    <g class="deer" transform="translate(128 12)"><path d="M18 62c6-10 22-12 34-8l6-10 4 2-3 10c4 3 5 8 3 12l6 8-4 3-7-8-10 2-6 12-4-1 4-12-11-2-8 10-4-2 8-12z"/><path d="M56 44l-4-12M56 44l6-10M52 36l-6-4M60 36l6-2" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="66" cy="50" r="3.5" fill="#ff4d5e"/></g>
+    <path d="M70 66 L210 82 M134 72 L210 82" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+    <path d="M208 70h90c10 0 18-10 20-22l8 2c-2 20-14 34-30 36h-70c-12 0-20-6-22-16z"/>
+    <path d="M206 96h118c6 0 10-4 12-8" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="262" cy="50" r="11"/><path d="M250 70c0-14 6-20 12-20s14 6 14 20z"/><path d="M252 44l10-16 12 12z" />
+    <path d="M284 46h22l-4 26h-20z"/>
+  </svg>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="ghost-santa" aria-hidden="true">
+    <svg viewBox="0 0 220 310">
+      <defs>
+        <radialGradient id="gsBody" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#ff6b7a"/><stop offset="1" stop-color="#c3142b"/></radialGradient>
+        <radialGradient id="gsFace" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#ffe2cf"/><stop offset="1" stop-color="#f2b896"/></radialGradient>
+      </defs>
+      <rect x="66" y="232" width="34" height="44" rx="8" fill="#c3142b"/>
+      <rect x="116" y="232" width="34" height="44" rx="8" fill="#c3142b"/>
+      <rect x="58" y="268" width="46" height="24" rx="10" fill="#1b1b22"/>
+      <rect x="112" y="268" width="46" height="24" rx="10" fill="#1b1b22"/>
+      <path d="M46 170 Q40 120 72 132 L70 210 Q50 205 46 170Z" fill="#c3142b"/>
+      <circle cx="52" cy="206" r="13" fill="#2d6b4a"/>
+      <ellipse cx="108" cy="190" rx="64" ry="64" fill="url(#gsBody)"/>
+      <rect x="102" y="128" width="12" height="104" rx="4" fill="#fff"/>
+      <rect x="42" y="228" width="132" height="16" rx="8" fill="#fff"/>
+      <rect x="44" y="194" width="128" height="15" rx="3" fill="#1b1b22"/>
+      <rect x="95" y="190" width="26" height="23" rx="3" fill="none" stroke="#ffcf6b" stroke-width="4"/>
+      <g class="gs-arm">
+        <path d="M150 150 Q178 128 186 92 L200 98 Q194 140 162 172Z" fill="#c3142b"/>
+        <rect x="181" y="84" width="24" height="12" rx="6" fill="#fff" transform="rotate(20 193 90)"/>
+        <circle cx="196" cy="76" r="13" fill="#2d6b4a"/>
+      </g>
+      <circle cx="108" cy="104" r="36" fill="url(#gsFace)"/>
+      <path d="M68 104 Q64 168 108 182 Q152 168 148 104 Q140 134 108 136 Q76 134 68 104Z" fill="#fff"/>
+      <ellipse cx="96" cy="121" rx="14" ry="7" fill="#fff"/><ellipse cx="120" cy="121" rx="14" ry="7" fill="#fff"/>
+      <circle cx="108" cy="113" r="7" fill="#f08b7c"/>
+      <circle cx="95" cy="100" r="4" fill="#2a2a33"/><circle cx="121" cy="100" r="4" fill="#2a2a33"/>
+      <circle cx="96.5" cy="98.5" r="1.3" fill="#fff"/><circle cx="122.5" cy="98.5" r="1.3" fill="#fff"/>
+      <path d="M88 91 Q95 86 102 91 M114 91 Q121 86 128 91" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <ellipse cx="84" cy="112" rx="7" ry="4" fill="#ff9aa0" opacity=".7"/><ellipse cx="132" cy="112" rx="7" ry="4" fill="#ff9aa0" opacity=".7"/>
+      <path d="M72 84 C74 44 118 24 160 46 L170 70 C150 58 130 60 144 84Z" fill="url(#gsBody)"/>
+      <rect x="66" y="76" width="84" height="16" rx="8" fill="#fff"/>
+      <circle cx="171" cy="70" r="11" fill="#fff"/>
+    </svg>
+  </div>
+
+  <div class="wl-hero">
+    <p class="wl-eyebrow">Landis+Gyr presents</p>
+    <p class="wl-script">Welcome to the</p>
+    <h1 class="wl-title">
+      <span class="wl-secret" id="wlSecret">SECRET SANTA</span>
+      <span class="wl-huddle">Huddle</span>
+    </h1>
+    <p class="wl-sub"><span>Games</span><i>✦</i><span>Music</span><i>✦</i><span>Santa</span><i>✦</i><span>Gifts</span><i>✦</i><span>Snacks</span></p>
+  </div>
+
+  <div class="wl-grid" id="wlGrid" aria-live="polite"><span class="bolt">⚡</span><span>Smart grid powering the village</span><b><span id="litCount">0</span>/<span id="houseCount">0</span> homes lit</b></div>
+
+  <button class="wl-enter" id="enterBtn"><span>Enter the Huddle</span><i class="chev"><b></b><b></b></i></button>
+  <button class="sound-hint" id="soundHint">♪ Click anywhere to start the music</button>
+</section>
+
+<!-- ============================ NAGIOS ============================ -->
+<main class="console" id="console">
+  <header class="c-head">
+    <div class="c-brand">
+      <span class="nag-badge"><i></i>NAGIOS</span>
+      <div>
+        <h2>Secret Santa <em>2026</em></h2>
+        <p>Christmas incident console · host <code>SECRET-SANTA-2026</code></p>
+      </div>
+    </div>
+    <div class="c-meta">
+      <button class="ghost" id="silenceBtn">🔕 Silence alarms</button>
+      <div class="online"><i></i><div><b>System online</b><small>Santa monitoring active</small></div></div>
+    </div>
+  </header>
+
+  <nav class="c-tabs">
+    <span class="tab on">All <b id="allTab">3</b></span>
+    <span class="tab">Critical <b id="criticalTab">3</b></span>
+    <span class="tab">Acknowledged <b id="warningTab">0</b></span>
+    <span class="tab">Resolved <b id="resolvedTab">0</b></span>
+    <span class="clock" id="clock"></span>
+  </nav>
+
+  <section class="kpis">
+    <div class="kpi k-crit"><span class="k-label">Critical</span><span class="k-num" id="criticalCount">3</span><span class="k-bar"><i id="critBar"></i></span></div>
+    <div class="kpi k-ack"><span class="k-label">Acknowledged</span><span class="k-num" id="warningCount">0</span><span class="k-bar"><i id="ackBar"></i></span></div>
+    <div class="kpi k-ok"><span class="k-label">Resolved</span><span class="k-num" id="resolvedCount">0</span><span class="k-bar"><i id="okBar"></i></span></div>
+  </section>
+
+  <div class="ticker" id="banner">Let the Secret Santa fun begin</div>
+
+  <section class="panel">
+    <div class="panel-head"><h3>Current incidents</h3><span>Live event queue</span></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Host</th><th>Service</th><th>Status</th><th>Duration</th><th>Status information</th><th>Actions</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <div id="allClear" class="all-clear" hidden>All alerts resolved — Christmas mission accomplished 🎄<small>No pending incidents. Only happy colleagues detected.</small></div>
+  </section>
+
+  <section class="games" aria-label="Fun games">
+    <div class="game-card g-riddle">
+      <span class="g-tag">Game 1</span>
+      <h3 id="riddleCardTitle">Riddle Rumble</h3>
+      <p>Teams race the stopwatch to crack festive riddles.</p>
+      <div class="g-btns">
+        <button class="primary" id="openRiddle">Rules & stopwatches</button>
+      </div>
+    </div>
+    <div class="game-card g-tune">
+      <span class="g-tag">Game 2</span>
+      <h3>Guess the Song</h3>
+      <p>Hear the tune, name the song, then hear the real thing.</p>
+      <button class="primary" id="openTune">Open game</button>
+    </div>
+  </section>
+
+  <footer class="c-foot">
+    <p>Acknowledge when an activity starts · Force check when it's complete</p>
+    <div class="c-foot-actions">
+      <button class="ghost" id="backBtn">← Welcome</button>
+      <button class="ghost" id="resetBtn">↻ Reset event</button>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================ OVERLAYS ============================ -->
+<div id="alertFlash" class="overlay" aria-live="assertive">
+  <div class="af-beam left"></div><div class="af-beam right"></div>
+  <div class="af-rings"><i></i><i></i><i></i></div>
+  <div class="af-body">
+    <svg class="af-icon" viewBox="0 0 100 90" aria-hidden="true"><path d="M50 6 L95 84 H5 Z" /><rect x="45" y="30" width="10" height="30" rx="4"/><circle cx="50" cy="71" r="6"/></svg>
+    <p class="af-kicker">Nagios · service alert · hard state</p>
+    <h1 class="af-title" id="afTitle" data-text="3 CRITICAL ALERTS">3 CRITICAL ALERTS</h1>
+    <div class="af-chips" id="afChips"></div>
+    <pre class="af-log" id="afLog"></pre>
+  </div>
+  <div class="af-bar"><i></i></div>
+</div>
+
+<div id="celebration" class="overlay" role="dialog" aria-modal="true" aria-label="All alerts resolved">
+  <div class="cel-card">
+    <p class="cel-kicker">State change · OK</p>
+    <h1>All alerts <em>resolved</em></h1>
+    <p class="cel-uptime"><span id="uptime">100.000</span>% Christmas uptime</p>
+    <p class="cel-sub">Gifts delivered · games completed · snacks service restored</p>
+    <p class="cel-slogan">🎅 Santa has signed off — party mode on</p>
+    <button class="primary" id="closeCel">Continue to dashboard</button>
+    <label class="song-pick cel-pick">🎵 <span data-songname="celebration">change song</span><input type="file" accept="audio/*" data-songpick="celebration" hidden></label>
+  </div>
+</div>
+
+<div id="santaShow" class="overlay">
+  <div class="bigsleigh">🦌 🦌 🦌 🎅🛷</div>
+  <div class="ho"><b>Ho Ho Ho!</b><span>Santa has entered the building</span></div>
+</div>
+
+<div class="modal" id="riddleModal" role="dialog" aria-modal="true" aria-labelledby="riddleTitle">
+  <div class="m-card wide rr-card">
+    <div class="sg-bg rr-bg" aria-hidden="true"><i></i><i></i><i></i></div>
+    <button class="m-x" data-close="riddleModal" aria-label="Close">✕</button>
+    <header class="rr-head">
+      <div><p class="sg-kicker">Game 1 · Riddle round</p><h2 class="rr-title" id="riddleTitle">Riddle Rumble</h2></div>
+    </header>
+    <div class="rr-tabs" role="tablist">
+      <button role="tab" data-tab="rrRules">📜 Rules</button>
+      <button role="tab" data-tab="rrWatch" class="on">⏱ Team stopwatches</button>
+    </div>
+    <section id="rrRules" hidden>
+      <div class="rr-rules-bar"><button class="ghost" id="editRules">✏️ Edit rules</button></div>
+      <ol class="rules" id="riddleRules"></ol>
+      <div id="rulesEditor" hidden>
+        <label class="hint" for="rulesText">One rule per line. Saved in this browser.</label>
+        <textarea id="rulesText" rows="10" spellcheck="true"></textarea>
+        <div class="m-actions">
+          <button class="primary" id="saveRules">Save rules</button>
+          <button class="ghost" id="cancelRules">Cancel</button>
+          <button class="ghost" id="resetRules">Reset to defaults</button>
+        </div>
+      </div>
+      <div class="rr-go-row" id="goRow">
+        <button class="begin-btn big-begin" id="beginBtn" data-begin>🎺 Let the game begin</button>
+        <div class="begin-opts">
+          <label class="song-pick">🎵 <span data-songname="gameBegin">change sound</span><input type="file" accept="audio/*" data-songpick="gameBegin" hidden></label>
+          <span class="range">play from <input type="text" inputmode="numeric" id="beginFrom" class="t-in" placeholder="0:00" aria-label="Begin sound plays from (m:ss)">
+            to <input type="text" inputmode="numeric" id="beginTo" class="t-in" placeholder="end" aria-label="Begin sound plays to (m:ss)"></span>
+        </div>
+      </div>
+    </section>
+    <section id="rrWatch">
+      <div class="rr-bar">
+        <span class="rr-lbl">Teams</span>
+        <div class="seg" id="teamCount"></div>
+        <span class="rr-space"></span>
+        <button class="rr-all go" id="startAll">▶ Start all</button>
+        <button class="rr-all" id="stopAll">❚❚ Stop all</button>
+        <button class="rr-all" id="resetAll">↺ Reset all</button>
+      </div>
+      <button class="rr-bigstart" id="bigStart" hidden><span>▶</span> Start all timers</button>
+      <div class="rr-teams" id="teams"></div>
+      <p class="sg-foot"><kbd>1</kbd>–<kbd>9</kbd> start / stop a team · <kbd>A</kbd> start all · <kbd>R</kbd> reset all · click a name to rename · ✕ removes a team</p>
+    </section>
+  </div>
+</div>
+
+<div class="modal" id="tuneModal" role="dialog" aria-modal="true" aria-label="Guess the song">
+  <div class="m-card wide sg-card">
+    <button class="m-x" data-close="tuneModal" aria-label="Close">✕</button>
+    <div class="sg-bg" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div id="tPlayView">
+      <header class="sg-head">
+        <div><p class="sg-kicker">Game 2 · Music round</p><h2 class="sg-title">Guess the <span>Song</span></h2></div>
+        <div class="sg-count"><b id="tNumBig">01</b><span id="tNumOf">/ 10</span></div>
+      </header>
+      <div class="sg-progress" id="tDots"></div>
+
+      <div class="sg-stage" id="tStage">
+        <div class="sg-turntable" aria-hidden="true">
+          <div class="sg-disc"><div class="sg-label" id="tLabel">?</div></div>
+          <div class="sg-arm"><i></i></div>
+        </div>
+        <div class="sg-side">
+          <div class="sg-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="sg-reveal" id="tReveal">
+            <figure class="poster" id="tPosterBox" hidden><img id="tPoster" alt=""><figcaption id="tPosterAlt"></figcaption></figure>
+            <div class="sg-info">
+              <p class="sg-hint" id="tHint">Listen closely…</p>
+              <h3 class="sg-name" id="tName">? ? ?</h3>
+              <p class="sg-movie" id="tMovie"></p>
+            </div>
+          </div>
+        </div>
+        <div class="sg-notes" id="tNotes" aria-hidden="true"></div>
+      </div>
+      <p class="t-status" id="tStatus" role="status"></p>
+
+      <div class="sg-ctrls">
+        <button class="sg-round" id="tPrev" aria-label="Previous song">←</button>
+        <button class="sg-play" id="tPlay" aria-label="Play tune">
+          <svg class="sg-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/></svg>
+          <span id="tPlayIc">▶</span>
+        </button>
+        <button class="sg-pill tick" id="tTick"><span class="ic">✓</span><b id="tTickLbl">Got it!</b></button>
+        <button class="sg-pill next" id="tNext"><b id="tNextLbl">Next song</b><span class="ic">→</span></button>
+      </div>
+      <p class="sg-foot"><kbd>Space</kbd> play · <kbd>Enter</kbd> got it · <kbd>→</kbd> next · <button class="link" id="tSetupBtn">⚙ Set up songs</button></p>
+    </div>
+
+    <div id="tSetupView" hidden>
+      <h2>Set up the songs <small class="s-count">(<span id="setupCount">10</span>)</small></h2>
+      <p class="hint"><b>Song</b> plays after a correct guess. <b>Tune</b> is an optional ready-cut instrumental clip to guess; without one, the song plays from <b>Clip from</b> for <b>Clip secs</b> — pick a part with no lyrics. After a correct guess, <b>Play song</b> plays from <b>Play from</b> to <b>Play to</b> (blank = to the end). Times are m:ss, e.g. 1:05. <b>Poster</b> appears with the answer. Files picked here last until the page reloads. To keep them, put the files in the repo and edit <code>js/config.js</code>.</p>
+      <div class="srow shead"><span>#</span><span>Song name</span><span>Movie</span><span>Song file</span><span>Tune clip</span><span>Poster</span><span>Clip from</span><span>Clip secs</span><span>Play from</span><span>Play to</span><span></span></div>
+      <div id="setupRows"></div>
+      <button class="add-song" id="addSong">+ Add song</button>
+      <div class="m-actions">
+        <button class="primary" id="setupDone">Done</button>
+        <button class="ghost" id="setupReset">Reset songs to defaults</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="beginShow" class="overlay" aria-hidden="true">
+  <div class="bg-rays"></div>
+  <p class="bg-small">Game 1 · Riddle Rumble</p>
+  <h1 class="bg-big"><span>Let the</span><span>game</span><span>begin!</span></h1>
+  <div class="bg-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="bg-skip">click to skip</p>
+</div>
+
+<div id="gameTimer"><small>Game timer</small><span id="timerDigits">0:00</span></div>
+
+<button class="mute-btn" id="muteBtn" aria-label="Mute all sound" title="Mute / unmute (M)">🔊</button>
+
+<div id="help" class="overlay">
+  <div class="help-card">
+    <h3>Keyboard shortcuts</h3>
+    <dl>
+      <dt>M</dt><dd>Mute / unmute all sound</dd>
+      <dt>C</dt><dd>Carol music on / off</dd>
+      <dt>S</dt><dd>Silence / re-arm Nagios alarms</dd>
+      <dt>H</dt><dd>HHH music (audio/hhh.mp3, else party beat)</dd>
+      <dt>D</dt><dd>Drumroll</dd>
+      <dt>G · Shift+G</dt><dd>2-minute game timer · stop timer</dd>
+      <dt>In Riddle Rumble</dt><dd>1–9 start/stop a team · A start all · R reset all</dd>
+      <dt>In Guess the Song</dt><dd>Space play · Enter got it · → next · ← prev</dd>
+      <dt>X</dt><dd>Santa entrance</dd>
+      <dt>Esc</dt><dd>Stop music & close overlays</dd>
+      <dt>B</dt><dd>Back to the welcome screen</dd>
+    </dl>
+    <p>Press <kbd>?</kbd> to hide.</p>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
