@@ -45,14 +45,11 @@ window.HUDDLE_CONFIG = {
     maxTeams: 12,                                                // most teams "+ Add team" allows
     penaltySeconds: 10,                                          // added by the "+10s" hint button
     rules: [
-      "Form teams — pick a team name and a captain.",
-      "The host reads one riddle aloud for everyone.",
-      "All team stopwatches start together the moment the riddle is read.",
-      "Captain raises a hand to answer — a correct answer stops that team's stopwatch.",
-      "Wrong answer? The clock keeps running, so keep thinking!",
-      "Need a hint? Ask the host — it adds 10 seconds to your time.",
-      "No phones, no search engines, no AI. Our monitoring will know.",
-      "Fastest time wins the round. A tie goes to one sudden-death riddle."
+      "Captain only: each team picks a captain. Only the captain gives answers to the volunteer; the whole team can discuss.",
+      "3 chances: each question gives 3 chances. After a correct answer, or after 3 wrong ones, the volunteer then handsout next question.",
+      "Final riddle: Q5 is given only after Q1 to Q4 are done. Combine the letters, find the word, then find the item.",
+      "Winning: the first team to bring the correct item to the host wins.",
+      "Fair play: no peeking at other teams' sheets, and the host's decision is final."
     ]
   },
 
